@@ -46,7 +46,8 @@ const getBookingById = async (id) => {
 };
 
 const cancelBooking = async (id, customerId) => {
-  const booking = await Booking.findOne({
+
+  const booking = await Booking.findOneAndDelete({
     _id: id,
     customer: customerId,
   });
@@ -54,10 +55,6 @@ const cancelBooking = async (id, customerId) => {
   if (!booking) {
     throw new Error("Booking not found");
   }
-
-  booking.bookingStatus = "Cancelled";
-
-  await booking.save();
 
   return booking;
 };

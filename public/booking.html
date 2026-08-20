@@ -25,27 +25,43 @@
 
         <nav class="navbar">
 
-            <a href="index.html" class="logo">
-
-                <span>Transport</span>Wallah
-
-            </a>
+           <a href="index.html" class="logo" style="color: black;">
+    <span>Transport</span>Wallah
+</a>
 
             <ul class="nav-links">
 
-                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
 
-                <li><a href="booking.html" class="active">Book Vehicle</a></li>
+                <li>
+                    <a href="booking.html" class="active">Book Vehicle</a>
+                </li>
 
-                <li><a href="contact.html">Contact</a></li>
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+                <li id="myBookingsNav" style="display: none;">
+                    <a href="my-bookings.html">My Bookings</a>
+                </li>
 
             </ul>
 
-            <div class="nav-buttons">
+            <div class="nav-buttons" id="navButtons">
 
-                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="login.html" class="btn btn-outline" id="loginBtn">
+                    Login
+                </a>
 
-                <a href="signup.html" class="btn btn-primary">Register</a>
+                <a href="signup.html" class="btn btn-primary" id="registerBtn">
+                    Register
+                </a>
+
+                <button class="btn btn-outline" id="logoutBtn" style="display: none;">
+                    Logout
+                </button>
 
             </div>
 
@@ -115,7 +131,7 @@
 
                         <label>Vehicle Type</label>
 
-                        <select id="vehicleType">
+                        <select id="vehicleType" required>
 
                             <option value="">Select Vehicle</option>
 
@@ -144,7 +160,8 @@
                         <input
                             type="text"
                             id="goodsType"
-                            placeholder="Furniture, Electronics etc">
+                            placeholder="Furniture, Electronics etc"
+                            required>
 
                     </div>
 
@@ -153,9 +170,11 @@
                         <label>Weight (KG)</label>
 
                         <input
-                            type="number"
+                            type="text"
                             id="weight"
-                            placeholder="100">
+                            placeholder="100"
+                              min="1"
+                            required>
 
                     </div>
 
@@ -164,9 +183,11 @@
                         <label>Distance (KM)</label>
 
                         <input
-                            type="number"
+                            type="text"
                             id="distance"
-                            placeholder="25">
+                            placeholder="25"
+                              min="1"
+                            required>
 
                     </div>
 

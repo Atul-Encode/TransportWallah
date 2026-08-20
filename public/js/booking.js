@@ -10,6 +10,13 @@ const token = localStorage.getItem("token");
 if (!token) {
     alert("Please Login First");
     window.location.href = "login.html";
+} else {
+
+    document.getElementById("loginBtn").style.display = "none";
+    document.getElementById("registerBtn").style.display = "none";
+
+    document.getElementById("logoutBtn").style.display = "inline-block";
+    document.getElementById("myBookingsNav").style.display = "block";
 }
 
 // ======================
@@ -77,31 +84,31 @@ bookingForm.addEventListener("submit", async (e) => {
 
     const bookingData = {
 
-        pickupAddress:
-            document.getElementById("pickupAddress").value,
+    pickupAddress:
+        document.getElementById("pickupAddress").value,
 
-        dropAddress:
-            document.getElementById("dropAddress").value,
+    dropAddress:
+        document.getElementById("dropAddress").value,
 
-        vehicleType:
-            document.getElementById("vehicleType").value,
+    vehicleType:
+        document.getElementById("vehicleType").value,
 
-        goodsType:
-            document.getElementById("goodsType").value,
+    goodsType:
+        document.getElementById("goodsType").value,
 
-        weight:
-            document.getElementById("weight").value,
+    weight:
+        Number(document.getElementById("weight").value),
 
-        distance:
-            document.getElementById("distance").value,
+    distance:
+        Number(document.getElementById("distance").value),
 
-        scheduledDate:
-            document.getElementById("scheduledDate").value,
+    scheduledDate:
+        document.getElementById("scheduledDate").value,
 
-        notes:
-            document.getElementById("notes").value
+    notes:
+        document.getElementById("notes").value
+};
 
-    };
 
     try {
 
@@ -147,3 +154,18 @@ bookingForm.addEventListener("submit", async (e) => {
     }
 
 });
+
+
+const logoutBtn = document.getElementById("logoutBtn");
+
+if (logoutBtn) {
+
+    logoutBtn.addEventListener("click", () => {
+
+        localStorage.removeItem("token");
+
+        window.location.href = "login.html";
+
+    });
+
+}
