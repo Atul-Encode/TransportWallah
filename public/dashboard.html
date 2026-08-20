@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>User Dashboard | TransportWallah</title>
+
+    <link rel="stylesheet" href="./css/variables.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="container">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <span>Transport</span>Wallah
+            </a>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="booking.html">Book Vehicle</a></li>
+
+                <li><a href="my-bookings.html">My Bookings</a></li>
+
+            </ul>
+
+            <div class="nav-buttons">
+
+                <button
+                    id="logoutBtn"
+                    class="btn btn-primary">
+
+                    Logout
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<section class="page-hero">
+
+    <div class="container">
+
+        <h1 id="welcomeUser">
+
+            Welcome 👋
+
+        </h1>
+
+        <p>
+
+            Manage your transport bookings from one place.
+
+        </p>
+
+    </div>
+
+</section>
+
+<section class="dashboard-section">
+
+    <div class="container">
+
+        <div class="dashboard-grid">
+
+            <div class="dashboard-card">
+
+                <h2 id="totalBookings">0</h2>
+
+                <p>Total Bookings</p>
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <h2 id="pendingBookings">0</h2>
+
+                <p>Pending</p>
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <h2 id="completedBookings">0</h2>
+
+                <p>Completed</p>
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <h2 id="cancelledBookings">0</h2>
+
+                <p>Cancelled</p>
+
+            </div>
+
+        </div>
+
+        <div class="quick-actions">
+
+            <h2>Quick Actions</h2>
+
+            <div class="action-buttons">
+
+                <a
+                    href="booking.html"
+                    class="btn btn-primary">
+
+                    Book Vehicle
+
+                </a>
+
+                <a
+                    href="my-bookings.html"
+                    class="btn btn-outline">
+
+                    My Bookings
+
+                </a>
+
+                <a
+                    href="profile.html"
+                    class="btn btn-outline">
+
+                    My Profile
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="recent-bookings">
+
+            <h2>Recent Bookings</h2>
+
+            <div id="recentBookingList">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="./js/dashboard.js"></script>
+
+</body>
+
+</html>

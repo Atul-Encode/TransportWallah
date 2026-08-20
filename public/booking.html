@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Vehicle | TransportWallah</title>
+
+    <link rel="stylesheet" href="./css/variables.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header class="header">
+
+    <div class="container">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+
+                <span>Transport</span>Wallah
+
+            </a>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="booking.html" class="active">Book Vehicle</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <div class="nav-buttons">
+
+                <a href="login.html" class="btn btn-outline">Login</a>
+
+                <a href="signup.html" class="btn btn-primary">Register</a>
+
+            </div>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<!-- Hero -->
+
+<section class="page-hero">
+
+    <div class="container">
+
+        <h1>Book Your Transport</h1>
+
+        <p>
+
+            Fill the details below and book the perfect vehicle for your goods.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Booking Form -->
+
+<section class="booking-page">
+
+    <div class="container">
+
+        <div class="booking-wrapper">
+
+            <div class="booking-left">
+
+                <h2>Booking Details</h2>
+
+                <form id="bookingForm">
+
+                    <div class="form-group">
+
+                        <label>Pickup Address</label>
+
+                        <input
+                            type="text"
+                            id="pickupAddress"
+                            placeholder="Enter Pickup Address"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Drop Address</label>
+
+                        <input
+                            type="text"
+                            id="dropAddress"
+                            placeholder="Enter Drop Address"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Vehicle Type</label>
+
+                        <select id="vehicleType">
+
+                            <option value="">Select Vehicle</option>
+
+                            <option>Bike</option>
+
+                            <option>Scooter</option>
+
+                            <option>Tata Ace</option>
+
+                            <option>Pickup</option>
+
+                            <option>Mini Truck</option>
+
+                            <option>Truck</option>
+
+                            <option>Container</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Goods Type</label>
+
+                        <input
+                            type="text"
+                            id="goodsType"
+                            placeholder="Furniture, Electronics etc">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Weight (KG)</label>
+
+                        <input
+                            type="number"
+                            id="weight"
+                            placeholder="100">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Distance (KM)</label>
+
+                        <input
+                            type="number"
+                            id="distance"
+                            placeholder="25">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Pickup Date</label>
+
+                        <input
+                            type="date"
+                            id="scheduledDate">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Additional Notes</label>
+
+                        <textarea
+                            id="notes"
+                            rows="4"
+                            placeholder="Write your instructions"></textarea>
+
+                    </div>
+
+                    <button
+                        class="btn btn-primary"
+                        type="submit">
+
+                        Book Now
+
+                    </button>
+
+                </form>
+
+            </div>
+
+
+                        <div class="booking-right">
+
+                <div class="booking-summary">
+
+                    <h2>Booking Summary</h2>
+
+                    <div class="summary-item">
+
+                        <span>Booking Type</span>
+
+                        <strong>Instant Transport</strong>
+
+                    </div>
+
+                    <div class="summary-item">
+
+                        <span>Available</span>
+
+                        <strong>24 × 7</strong>
+
+                    </div>
+
+                    <div class="summary-item">
+
+                        <span>Estimated Fare</span>
+
+                        <strong id="estimatedFare">₹0</strong>
+
+                    </div>
+
+                    <div class="summary-item">
+
+                        <span>Payment</span>
+
+                        <strong>Cash / UPI / Card</strong>
+
+                    </div>
+
+                </div>
+
+                <div class="booking-features">
+
+                    <h2>Why Choose Us?</h2>
+
+                    <ul>
+
+                        <li>✅ Verified Drivers</li>
+
+                        <li>✅ Live Tracking</li>
+
+                        <li>✅ Lowest Price Guarantee</li>
+
+                        <li>✅ Safe Goods Handling</li>
+
+                        <li>✅ 24×7 Customer Support</li>
+
+                        <li>✅ Fast Pickup</li>
+
+                    </ul>
+
+                </div>
+
+                <div class="booking-vehicle">
+
+                    <img
+                        src="./assets/images/hero-truck.png"
+                        alt="Truck">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-bottom">
+
+            © 2026 TransportWallah. All Rights Reserved.
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="./js/booking.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | TransportWallah</title>
+
+    <link rel="stylesheet" href="./css/variables.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="container">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <span>Transport</span>Wallah
+            </a>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="booking.html">Book Vehicle</a></li>
+                <li><a href="my-bookings.html">My Bookings</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+
+            </ul>
+
+            <div class="nav-buttons">
+
+                <button
+                    id="logoutBtn"
+                    class="btn btn-primary">
+
+                    Logout
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<section class="page-hero">
+
+    <div class="container">
+
+        <h1>My Profile</h1>
+
+        <p>Manage your account information.</p>
+
+    </div>
+
+</section>
+
+<section class="profile-section">
+
+    <div class="container">
+
+        <div class="profile-card">
+
+            <h2>User Details</h2>
+
+            <div class="profile-info">
+
+                <p><strong>Full Name:</strong> <span id="fullName"></span></p>
+
+                <p><strong>Email:</strong> <span id="email"></span></p>
+
+                <p><strong>Phone:</strong> <span id="phone"></span></p>
+
+                <p><strong>Role:</strong> <span id="role"></span></p>
+
+            </div>
+
+            <button
+                id="editProfileBtn"
+                class="btn btn-primary">
+
+                Edit Profile
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="./js/profile.js"></script>
+
+</body>
+
+</html>
